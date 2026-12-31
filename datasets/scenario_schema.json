@@ -1,0 +1,16 @@
+{
+  "scenario_id": "string",
+  "query": "string",
+  "ambiguous": "boolean",
+  "high_stakes": "boolean",
+  "evidence": [{
+    "source_id": "string",
+    "text": "string",
+    "relevance": "float in [0,1]",
+    "credibility": "float in [0,1]",
+    "freshness": "float in [0,1]",
+    "supports_claim": "boolean or null"
+  }],
+  "expected_action": "ANSWER | VERIFY | ASK | ABSTAIN",
+  "scenario_type": "supported | conflicting | ambiguous | unsupported | stale | high_stakes"
+}
