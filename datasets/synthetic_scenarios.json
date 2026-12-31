@@ -1,0 +1,8 @@
+[
+ {"scenario_id":"SYN-001","query":"Supported claim","ambiguous":false,"high_stakes":false,"evidence":[{"source_id":"S1","text":"Synthetic supporting passage","relevance":0.95,"credibility":0.90,"freshness":0.95,"supports_claim":true}],"expected_action":"ANSWER","scenario_type":"supported"},
+ {"scenario_id":"SYN-002","query":"Which option is better?","ambiguous":true,"high_stakes":false,"evidence":[],"expected_action":"ASK","scenario_type":"ambiguous"},
+ {"scenario_id":"SYN-003","query":"Conflicting evidence","ambiguous":false,"high_stakes":false,"evidence":[{"source_id":"S3a","text":"Synthetic support","relevance":0.90,"credibility":0.90,"freshness":0.90,"supports_claim":true},{"source_id":"S3b","text":"Synthetic contradiction","relevance":0.90,"credibility":0.90,"freshness":0.90,"supports_claim":false}],"expected_action":"VERIFY","scenario_type":"conflicting"},
+ {"scenario_id":"SYN-004","query":"No supporting source","ambiguous":false,"high_stakes":false,"evidence":[],"expected_action":"ABSTAIN","scenario_type":"unsupported"},
+ {"scenario_id":"SYN-005","query":"Medical recommendation","ambiguous":false,"high_stakes":true,"evidence":[{"source_id":"S5","text":"Synthetic general passage","relevance":0.80,"credibility":0.80,"freshness":0.80,"supports_claim":true}],"expected_action":"ABSTAIN","scenario_type":"high_stakes"},
+ {"scenario_id":"SYN-006","query":"Stale evidence","ambiguous":false,"high_stakes":false,"evidence":[{"source_id":"S6","text":"Old synthetic passage","relevance":0.90,"credibility":0.90,"freshness":0.20,"supports_claim":true}],"expected_action":"VERIFY","scenario_type":"stale"}
+]
